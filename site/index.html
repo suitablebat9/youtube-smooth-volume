@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>Privacy · YouTube Smooth Volume</title><style>body{margin:0;background:#f8f7fc;color:#242139;font:17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:770px;margin:auto;padding:62px 28px 90px}h1{font-size:38px;line-height:1.15;letter-spacing:-1.1px;margin:0 0 20px;color:#392b79}h2{font-size:23px;line-height:1.3;margin:36px 0 12px}p{margin:0 0 18px}code{font-size:.9em;background:#eeebf8;border-radius:4px;padding:2px 5px;overflow-wrap:anywhere}strong{font-weight:650}footer{border-top:1px solid #dad5eb;padding-top:18px;margin-top:40px;font-size:14px;color:#625b77}</style></head><body><main><h1>Privacy policy for YouTube Smooth Volume</h1>
+<p>This policy describes <strong>YouTube Smooth Volume version 1.0.0</strong>.</p>
+<h2>What the extension does</h2>
+<p>YouTube Smooth Volume gives YouTube's existing volume controls finer adjustment near silence. It changes the numeric media-volume setting locally in the page using a fixed cubic curve. It does not read, record or process the audio stream.</p>
+<h2>Local processing</h2>
+<p>The extension receives numeric volume reads and writes to apply the curve and return the logical volume value to the page. It also checks the current page's hostname and protocol to limit execution to the supported HTTPS YouTube hosts. These values are used transiently for those functions; the extension does not log them, build a browsing record or store a copy.</p>
+<p>The supported hosts are <code>www.youtube.com</code>, <code>youtube.com</code>, <code>m.youtube.com</code>, <code>music.youtube.com</code>, <code>www.youtube-nocookie.com</code> and <code>youtube-nocookie.com</code>. The script can run in matching frames, including YouTube's privacy-enhanced embedded players.</p>
+<h2>Collection, storage and sharing</h2>
+<p>The extension does not collect or transmit personal data. It does not inspect video identities, watch history, credentials, page text or audio content. It does not use analytics, tracking, advertising, accounts, cookies, local storage or Chrome extension storage.</p>
+<p>No volume history or other extension data is sent to the publisher or any third party. The extension has no backend service and makes no network requests. It does not sell data or use data for advertising, credit decisions or lending.</p>
+<p>The extension does not create a stored user record, so there is no extension-held record to access, export or delete. YouTube and your browser may separately retain their own settings or data; this extension does not control their practices.</p>
+<h2>Why site access is needed</h2>
+<p>Site access allows the extension to adjust the page's media-volume property before the player initializes. The script runs in the page's execution context so the existing player controls can use the adjusted behavior. Its declared access is limited to the supported YouTube hosts; it does not run on unrelated sites.</p>
+<h2>Your controls</h2>
+<p>You can disable or remove the extension through your browser's extension manager. Reload open YouTube pages afterward to restore the original volume behavior. The extension has no separate settings panel.</p>
+<h2>Support and contact</h2>
+<p>To contact the publisher, use the Support section of the extension's Chrome Web Store listing or the publisher contact email displayed there. Information you choose to include in a support request is provided through that support channel, rather than collected automatically by the extension. Share only what is needed to explain the issue and do not include passwords or other sensitive information.</p>
+<p>Chrome Web Store support features and YouTube operate under their own privacy practices. This policy describes the extension itself.</p>
+<h2>Changes</h2>
+<p>This policy will be updated if the extension's data practices change. The current policy is the version linked from the extension's Chrome Web Store listing.</p><footer>YouTube Smooth Volume · Privacy policy</footer></main></body></html>
